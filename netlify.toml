@@ -1,0 +1,12 @@
+[build]
+  base = "."
+  command = "rm -rf ../haoxin 2>/dev/null || true && npm install && npm run build"
+  publish = ".next"
+
+[build.environment]
+  NEXT_PUBLIC_SUPABASE_URL = "https://holesbcfdgclgtoeiqpe.supabase.co"
+  NEXT_PUBLIC_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhvbGVzYmNmZGdjbGd0b2VpcXBlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Njc0Mzk5OTksImV4cCI6MjA4MzAxNTk5OX0.jPyQjDAr5kovBJBtPukn6pNuaFfvKIfmwiKKNuJtr_c"
+  NEXT_PUBLIC_SUPABASE_STORAGE_BUCKET = "uploads"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
